@@ -238,25 +238,6 @@ const entries = [
     "imageAlt": "Pessoa usando camisa social branca e calça jeans, sentada em um café"
   },
   {
-    "id": "sandalia",
-    "type": "product",
-    "title": "TÊNIS HANDBALL SPEZIAL",
-    "description": "Tamanho 36",
-    "category": "sapatos",
-    "favorite": true,
-    "tags": [
-      "adidas",
-      "handball spezial",
-      "handball",
-      "spezial",
-      "bordô",
-      "tênis"
-    ],
-    "image": "/images/adidas-handball-spezial.png",
-    "imageAlt": "Tênis Adidas Handball Spezial vinho e creme, visto de lado",
-    "imageFit": "contain"
-  },
-  {
     "id": "brincos",
     "type": "product",
     "title": "Relógio Boxy Bicolor Quadrado Dourado e Prata",
@@ -438,10 +419,22 @@ const entries = [
     "description": "Uma bolsa metalizada para dar um toque de brilho e elegância aos looks.",
     "category": "acessorios",
     "favorite": false,
+    "received": true,
     "tags": ["bolsa", "dourada", "metalizada", "acessórios"],
     "image": "/images/bolsa-dourada.png",
     "imageAlt": "Colagem de bolsas metalizadas em dourado e prata, em diferentes modelos",
     "imageFit": "contain"
+  },
+  {
+    "id": "bolsa-preta",
+    "type": "open",
+    "title": "Bolsa Preta",
+    "description": "Um clássico versátil que combina com tudo e deixa qualquer look ainda mais elegante.",
+    "category": "acessorios",
+    "favorite": false,
+    "tags": ["bolsa", "preta", "acessórios"],
+    "image": "",
+    "imageAlt": "Foto da bolsa preta será adicionada em breve"
   },
   {
     "id": "wella-oil-reflections-duo",
