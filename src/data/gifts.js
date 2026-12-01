@@ -160,6 +160,70 @@ const entries = [
     "imageAlt": "Pessoa usando calça branca de perna ampla e blusa de poás bordô"
   },
   {
+    "id": "calca-jeans-z1975-clara",
+    "type": "product",
+    "title": "Calça Jeans Z1975 Clara",
+    "description": "Tamanho 32",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "z1975", "clara", "zara", "roupas"],
+    "image": "/images/calca-jeans-z1975-clara.png",
+    "imageAlt": "Calça jeans azul-clara de cintura alta e modelagem reta",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-z1975-straight-cintura-alta-comprimento-longo-p08228021.html?v1=546141808"
+  },
+  {
+    "id": "calca-borgonha",
+    "type": "product",
+    "title": "Calça Borgonha",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça", "borgonha", "roupas", "tamanho 34"],
+    "image": "/images/calca-borgonha.png",
+    "imageAlt": "Calça de modelagem ampla em tom borgonha",
+    "productUrl": "https://www.zara.com/br/pt/-p08246252.html?v1=582286883"
+  },
+  {
+    "id": "calca-zw-collection-wide-leg",
+    "type": "product",
+    "title": "Calça Zw Collection Wide Leg",
+    "description": "Tamanho 32",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "wide leg", "zw collection", "zara", "tamanho 32", "roupas"],
+    "image": "/images/calca-zw-collection-wide-leg.png",
+    "imageAlt": "Calça jeans azul-escura de modelagem wide leg",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-zw-collection-perna-larga-cintura-alta-p00595811.html?v1=546142651"
+  },
+  {
+    "id": "blusa-colete-preta",
+    "type": "product",
+    "title": "Blusa Colete Preta",
+    "description": "Tamanho PP/EP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "colete", "preta", "zara", "tamanho PP", "roupas"],
+    "image": "/images/blusa-colete-preta.png",
+    "imageAlt": "Colete preto sem mangas, ajustado e com zíper frontal",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/colete-ajustado-com-volume-p02010754.html?v1=546163737"
+  },
+  {
+    "id": "blusa-top-peplum",
+    "type": "product",
+    "title": "Blusa Top Peplum",
+    "description": "Tamanho PP/EP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "top peplum", "zara", "tamanho PP", "roupas"],
+    "image": "/images/blusa-top-peplum.png",
+    "imageAlt": "Blusa preta sem mangas com cintura peplum e fechos frontais",
+    "imageFit": "cover",
+    "productUrl": "https://www.zara.com/br/pt/top-peplum-com-alamares-p05029258.html?v1=565488140"
+  },
+  {
     "id": "tenis",
     "type": "product",
     "title": "Nike Dunk Low Cacao Wow",
@@ -286,7 +350,7 @@ const entries = [
     "id": "pijama",
     "type": "open",
     "title": "Calça Poá",
-    "description": "Tamanho 34",
+    "description": "Tamanho 32",
     "category": "roupas",
     "favorite": false,
     "tags": [
@@ -297,6 +361,19 @@ const entries = [
     "image": "/images/calca-poa.png",
     "imageAlt": "Calça branca com estampa de poás pretos",
     "imagePosition": "center 100%"
+  },
+  {
+    "id": "calca-poa-jeans",
+    "type": "product",
+    "title": "Calça Poá Jeans",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "poá", "zara", "tamanho 34", "roupas"],
+    "image": "/images/calca-poa-jeans.png",
+    "imageAlt": "Calça jeans azul com estampa de poás claros e modelagem culotte",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-z1975-culottes-cintura-alta-com-bolinhas-p06460151.html?v1=550765838"
   },
   {
     "id": "bota",
