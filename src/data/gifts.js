@@ -427,14 +427,16 @@ const entries = [
   },
   {
     "id": "bolsa-preta",
-    "type": "open",
+    "type": "product",
     "title": "Bolsa Preta",
     "description": "Um clássico versátil que combina com tudo e deixa qualquer look ainda mais elegante.",
     "category": "acessorios",
     "favorite": false,
     "tags": ["bolsa", "preta", "acessórios"],
-    "image": "",
-    "imageAlt": "Foto da bolsa preta será adicionada em breve"
+    "image": "/images/bolsa-preta.png",
+    "imageAlt": "Bolsa preta pequena de material tressê com alça de corrente dourada",
+    "imageFit": "contain",
+    "productUrl": "https://www.santalolla.com.br/bolsa-p-material-tresse-preto-3010461/p?skuId=1139525"
   },
   {
     "id": "wella-oil-reflections-duo",
