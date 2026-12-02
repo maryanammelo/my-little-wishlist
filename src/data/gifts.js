@@ -224,6 +224,18 @@ const entries = [
     "productUrl": "https://www.zara.com/br/pt/top-peplum-com-alamares-p05029258.html?v1=565488140"
   },
   {
+    "id": "blusa-assimetrica",
+    "type": "product",
+    "title": "Blusa Assimétrica",
+    "description": "Tamanho PP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "assimétrica", "renda", "cea", "tamanho PP", "roupas"],
+    "image": "/images/blusa-assimetrica.png",
+    "imageAlt": "Blusa preta assimétrica com gola halter e acabamento de renda na barra",
+    "productUrl": "https://www.cea.com.br/blusa-assimetrica-feminina-halterneck-com-renda-preta-1110006-preto/p"
+  },
+  {
     "id": "tenis",
     "type": "product",
     "title": "Nike Dunk Low Cacao Wow",
