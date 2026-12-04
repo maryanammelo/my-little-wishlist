@@ -640,6 +640,20 @@ const entries = [
     "image": "/images/colares-de-prata-referencias.png",
     "imageAlt": "Inspiração de colares delicados de prata usados em camadas",
     "imageFit": "contain"
+  },
+  {
+    "id": "blusa-vermelha",
+    "type": "product",
+    "title": "Blusa Vermelha",
+    "description": "Tamanho PP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "vermelha", "balonê", "cetim", "decote coração", "Renner", "tamanho PP"],
+    "image": "/images/blusa-vermelha.png",
+    "imageAlt": "Blusa vermelha de cetim com decote coração e alças finas",
+    "imageFit": "contain",
+    "productUrl": "https://www.lojasrenner.com.br/p/blusa-balone-em-cetim-com-decote-coracao/-/A-931635426-br.lr?sku=931635522",
+    "store": "Renner"
   }
 ]
 
