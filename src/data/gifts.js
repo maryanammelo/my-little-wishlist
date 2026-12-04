@@ -1,5 +1,109 @@
 // Conteúdo demonstrativo. Substitua por suas próprias escolhas e fotos autorizadas.
 const entries = [
+  {
+    "id": "blusa-vermelha",
+    "type": "product",
+    "title": "Blusa Vermelha",
+    "description": "Tamanho PP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "vermelha", "balonê", "cetim", "decote coração", "Renner", "tamanho PP"],
+    "image": "/images/blusa-vermelha.png",
+    "imageAlt": "Blusa vermelha de cetim com decote coração e alças finas",
+    "imageFit": "contain",
+    "productUrl": "https://www.lojasrenner.com.br/p/blusa-balone-em-cetim-com-decote-coracao/-/A-931635426-br.lr?sku=931635522",
+    "store": "Renner"
+  },
+  {
+    "id": "calca-jeans-confort",
+    "type": "product",
+    "title": "Calça Jeans Confort",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça", "jeans", "reta", "comfort", "Renner", "tamanho 34"],
+    "image": "/images/calca-jeans-confort.png",
+    "imageAlt": "Calça jeans azul de corte reto usada por uma modelo",
+    "productUrl": "https://www.lojasrenner.com.br/p/calca-reta-comfort-em-jeans-premium-com-cintura-media/-/A-931834505-COR931834505-204.br.lr?sku=931834530",
+    "store": "Renner"
+  },
+  {
+    "id": "calca-preta-strass",
+    "type": "product",
+    "title": "Calça Preta Strass",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça", "preta", "jeans", "strass", "wide leg", "Renner", "tamanho 34"],
+    "image": "/images/calca-preta-strass.png",
+    "imageAlt": "Calça jeans preta wide leg com aplicações brilhantes usada por uma modelo",
+    "productUrl": "https://www.lojasrenner.com.br/p/calca-wide-leg-em-jeans-com-cintura-media-e-aplicacao-de-brilho/-/A-931455142-br.lr?sku=931455193",
+    "store": "Renner"
+  },
+  {
+    "id": "bolsa-preta",
+    "type": "product",
+    "title": "Bolsa Preta",
+    "description": "Um clássico versátil que combina com tudo e deixa qualquer look ainda mais elegante.",
+    "category": "acessorios",
+    "favorite": false,
+    "tags": ["bolsa", "preta", "acessórios"],
+    "image": "/images/bolsa-preta.png",
+    "imageAlt": "Bolsa preta pequena de material tressê com alça de corrente dourada",
+    "imageFit": "contain",
+    "productUrl": "https://www.santalolla.com.br/bolsa-p-material-tresse-preto-3010461/p?skuId=1139525"
+  },
+  {
+    "id": "calca-jeans-z1975-clara",
+    "type": "product",
+    "title": "Calça Jeans Z1975 Clara",
+    "description": "Tamanho 32",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "z1975", "clara", "zara", "roupas"],
+    "image": "/images/calca-jeans-z1975-clara.png",
+    "imageAlt": "Calça jeans azul-clara de cintura alta e modelagem reta",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-z1975-straight-cintura-alta-comprimento-longo-p08228021.html?v1=546141808"
+  },
+  {
+    "id": "calca-borgonha",
+    "type": "product",
+    "title": "Calça Borgonha",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça", "borgonha", "roupas", "tamanho 34"],
+    "image": "/images/calca-borgonha.png",
+    "imageAlt": "Calça de modelagem ampla em tom borgonha",
+    "productUrl": "https://www.zara.com/br/pt/-p08246252.html?v1=582286883"
+  },
+  {
+    "id": "calca-zw-collection-wide-leg",
+    "type": "product",
+    "title": "Calça Zw Collection Wide Leg",
+    "description": "Tamanho 32",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "wide leg", "zw collection", "zara", "tamanho 32", "roupas"],
+    "image": "/images/calca-zw-collection-wide-leg.png",
+    "imageAlt": "Calça jeans azul-escura de modelagem wide leg",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-zw-collection-perna-larga-cintura-alta-p00595811.html?v1=546142651"
+  },
+  {
+    "id": "blusa-colete-preta",
+    "type": "product",
+    "title": "Blusa Colete Preta",
+    "description": "Tamanho PP/EP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "colete", "preta", "zara", "tamanho PP", "roupas"],
+    "image": "/images/blusa-colete-preta.png",
+    "imageAlt": "Colete preto sem mangas, ajustado e com zíper frontal",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/colete-ajustado-com-volume-p02010754.html?v1=546163737"
+  },
     {
     "id": "bolsa-borgonha",
     "type": "product",
@@ -12,35 +116,16 @@ const entries = [
     "imageAlt": "Relógio de caixa quadrada prateada com pulseira metálica",
     "productUrl": "https://vt.tiktok.com/ZS9f5cdcSseRG-rx7vY/"
   },
-{
+  {
     "id": "fone-de-ouvido",
     "type": "product",
     "title": "AirPods Pro 3",
     "description": "Uma pausa no mundo, com a minha playlist favorita.",
     "category": "eletronicos",
     "favorite": true,
-    "tags": [
-      "fone",
-      "música",
-      "headphone"
-    ],
+    "tags": ["fone", "música", "headphone"],
     "image": "/images/fone-airpods.png",
     "imageAlt": "AirPods brancos com estojo de carregamento aberto"
-  },
-  {
-    "id": "perfume",
-    "type": "product",
-    "title": "Vénus Eau de Parfum Perfume - Nina Ricci",
-    "description": "Um toque dourado de charme para deixar cada momento ainda mais especial.",
-    "category": "beleza",
-    "favorite": true,
-    "tags": [
-      "perfume",
-      "floral"
-    ],
-    "image": "/images/venus-eau-de-parfum-nina-ricci.png",
-    "imageAlt": "Perfume Vénus Eau de Parfum Nina Ricci com frasco dourado em formato de concha",
-    "imageFit": "contain"
   },
   {
     "id": "flores",
@@ -55,56 +140,6 @@ const entries = [
     ],
     "image": "/images/buque-de-flores-referencias.png",
     "imageAlt": "Colagem com quatro buquês em estilos e combinações de cores diferentes",
-    "imageFit": "contain"
-  },
-  {
-    "id": "cardigan",
-    "type": "product",
-    "title": "Vestido amarelo manteiga",
-    "description": "Siren Gaze Vestido Feminino Elegante de Verão Amarelo - SHEIN Tamanho PP/XS",
-    "category": "roupas",
-    "favorite": true,
-    "received": true,
-    "tags": [
-      "vestido",
-      "amarelo manteiga",
-      "siren gaze",
-      "shein",
-      "tamanho PP",
-      "XS"
-    ],
-    "image": "/images/vestido-amarelo-manteiga.png",
-    "imageAlt": "Vestido amarelo manteiga com gola ampla e botões dourados",
-    "productUrl": "https://onelink.shein.com/60/67tm5q6kovca?shc=2_RdFb4LZ5xTg",
-    "preferences": {
-      "colors": [
-        "Creme",
-        "Vinho"
-      ],
-      "materials": [
-        "Algodão",
-        "Tricô macio"
-      ]
-    }
-  },
-  {
-    "id": "sapatilha",
-    "type": "product",
-    "title": "Adidas Samba Og Maroon Cream White Bordô",
-    "description": "Tamanho 36",
-    "category": "sapatos",
-    "favorite": true,
-    "received": true,
-    "tags": [
-      "adidas",
-      "samba",
-      "maroon",
-      "cream",
-      "white",
-      "bordô"
-    ],
-    "image": "/images/adidas-samba-og-maroon-cream-white.png",
-    "imageAlt": "Tênis Adidas Samba OG em bordô e branco, visto de lado",
     "imageFit": "contain"
   },
   {
@@ -158,57 +193,6 @@ const entries = [
     ],
     "image": "/images/calca-branca-jeans-alfaiataria.png",
     "imageAlt": "Pessoa usando calça branca de perna ampla e blusa de poás bordô"
-  },
-  {
-    "id": "calca-jeans-z1975-clara",
-    "type": "product",
-    "title": "Calça Jeans Z1975 Clara",
-    "description": "Tamanho 32",
-    "category": "roupas",
-    "favorite": false,
-    "tags": ["calça jeans", "z1975", "clara", "zara", "roupas"],
-    "image": "/images/calca-jeans-z1975-clara.png",
-    "imageAlt": "Calça jeans azul-clara de cintura alta e modelagem reta",
-    "imageFit": "contain",
-    "productUrl": "https://www.zara.com/br/pt/jeans-z1975-straight-cintura-alta-comprimento-longo-p08228021.html?v1=546141808"
-  },
-  {
-    "id": "calca-borgonha",
-    "type": "product",
-    "title": "Calça Borgonha",
-    "description": "Tamanho 34",
-    "category": "roupas",
-    "favorite": false,
-    "tags": ["calça", "borgonha", "roupas", "tamanho 34"],
-    "image": "/images/calca-borgonha.png",
-    "imageAlt": "Calça de modelagem ampla em tom borgonha",
-    "productUrl": "https://www.zara.com/br/pt/-p08246252.html?v1=582286883"
-  },
-  {
-    "id": "calca-zw-collection-wide-leg",
-    "type": "product",
-    "title": "Calça Zw Collection Wide Leg",
-    "description": "Tamanho 32",
-    "category": "roupas",
-    "favorite": false,
-    "tags": ["calça jeans", "wide leg", "zw collection", "zara", "tamanho 32", "roupas"],
-    "image": "/images/calca-zw-collection-wide-leg.png",
-    "imageAlt": "Calça jeans azul-escura de modelagem wide leg",
-    "imageFit": "contain",
-    "productUrl": "https://www.zara.com/br/pt/jeans-zw-collection-perna-larga-cintura-alta-p00595811.html?v1=546142651"
-  },
-  {
-    "id": "blusa-colete-preta",
-    "type": "product",
-    "title": "Blusa Colete Preta",
-    "description": "Tamanho PP/EP",
-    "category": "roupas",
-    "favorite": false,
-    "tags": ["blusa", "colete", "preta", "zara", "tamanho PP", "roupas"],
-    "image": "/images/blusa-colete-preta.png",
-    "imageAlt": "Colete preto sem mangas, ajustado e com zíper frontal",
-    "imageFit": "contain",
-    "productUrl": "https://www.zara.com/br/pt/colete-ajustado-com-volume-p02010754.html?v1=546163737"
   },
   {
     "id": "blusa-top-peplum",
@@ -440,18 +424,6 @@ const entries = [
     "imageFit": "contain"
   },
   {
-    "id": "necessaire",
-    "type": "open",
-    "title": "Kit Wella Fusion Shampoo e Condicionador",
-    "description": "Um duo para transformar o cuidado dos fios em um ritual especial, com shampoo e condicionador.",
-    "category": "beleza",
-    "favorite": false,
-    "tags": ["wella", "fusion", "shampoo", "condicionador", "cabelos"],
-    "image": "/images/wella-fusion-duo.png",
-    "imageAlt": "Kit Wella Professionals Fusion com shampoo e condicionador",
-    "imageFit": "contain"
-  },
-  {
     "id": "calca-marrom-zara",
     "type": "product",
     "title": "Calça marrom",
@@ -502,41 +474,15 @@ const entries = [
     "imageFit": "contain"
   },
   {
-    "id": "bolsa-dourada",
-    "type": "open",
-    "title": "Bolsa Dourada",
-    "description": "Uma bolsa metalizada para dar um toque de brilho e elegância aos looks.",
-    "category": "acessorios",
-    "favorite": false,
-    "received": true,
-    "tags": ["bolsa", "dourada", "metalizada", "acessórios"],
-    "image": "/images/bolsa-dourada.png",
-    "imageAlt": "Colagem de bolsas metalizadas em dourado e prata, em diferentes modelos",
-    "imageFit": "contain"
-  },
-  {
-    "id": "bolsa-preta",
+    "id": "perfume",
     "type": "product",
-    "title": "Bolsa Preta",
-    "description": "Um clássico versátil que combina com tudo e deixa qualquer look ainda mais elegante.",
-    "category": "acessorios",
-    "favorite": false,
-    "tags": ["bolsa", "preta", "acessórios"],
-    "image": "/images/bolsa-preta.png",
-    "imageAlt": "Bolsa preta pequena de material tressê com alça de corrente dourada",
-    "imageFit": "contain",
-    "productUrl": "https://www.santalolla.com.br/bolsa-p-material-tresse-preto-3010461/p?skuId=1139525"
-  },
-  {
-    "id": "wella-oil-reflections-duo",
-    "type": "open",
-    "title": "Kit Wella Professionals Oil Reflections Duo",
-    "description": "Um duo de shampoo e condicionador para deixar o cuidado dos fios ainda mais especial, com brilho e leveza.",
+    "title": "Vénus Eau de Parfum Perfume - Nina Ricci",
+    "description": "Um toque dourado de charme para deixar cada momento ainda mais especial.",
     "category": "beleza",
-    "favorite": false,
-    "tags": ["wella", "oil reflections", "shampoo", "condicionador", "cabelos"],
-    "image": "/images/wella-oil-reflections-duo.png",
-    "imageAlt": "Kit Wella Professionals Oil Reflections com shampoo e condicionador",
+    "favorite": true,
+    "tags": ["perfume", "floral"],
+    "image": "/images/venus-eau-de-parfum-nina-ricci.png",
+    "imageAlt": "Perfume Vénus Eau de Parfum Nina Ricci com frasco dourado em formato de concha",
     "imageFit": "contain"
   },
   {
@@ -592,20 +538,6 @@ const entries = [
     "productUrl": "https://www.vivara.com.br/anel-life-colors-em-prata-925-com-pedras-incolores-al01028600/p"
   },
   {
-    "id": "charm-pendente-paleta-artista-pandora",
-    "type": "product",
-    "title": "Charm Pendente Paleta de Artista",
-    "description": "Um charm Pandora colorido que celebra a criatividade e a paixão por criar.",
-    "category": "acessorios",
-    "favorite": false,
-    "tags": ["charm", "pandora", "paleta de artista", "criatividade"],
-    "image": "/images/charm-pendente-paleta-artista-pandora.png",
-    "imageAlt": "Charm Pandora prateado em formato de paleta de artista com pedras coloridas",
-    "imageFit": "contain",
-    "received": true,
-    "productUrl": "https://br.pandora.net/pt/charms/charm-pendente-paleta-de-artista/799320C01.html?product_finding_method=plp"
-  },
-  {
     "id": "roupas-rosa-claro",
     "type": "open",
     "title": "Roupas Rosa claro",
@@ -642,44 +574,81 @@ const entries = [
     "imageFit": "contain"
   },
   {
-    "id": "blusa-vermelha",
+    "id": "cardigan",
     "type": "product",
-    "title": "Blusa Vermelha",
-    "description": "Tamanho PP",
+    "title": "Vestido amarelo manteiga",
+    "description": "Siren Gaze Vestido Feminino Elegante de Verão Amarelo - SHEIN Tamanho PP/XS",
     "category": "roupas",
+    "favorite": true,
+    "received": true,
+    "tags": [
+      "vestido",
+      "amarelo manteiga",
+      "siren gaze",
+      "shein",
+      "tamanho PP",
+      "XS"
+    ],
+    "image": "/images/vestido-amarelo-manteiga.png",
+    "imageAlt": "Vestido amarelo manteiga com gola ampla e botões dourados",
+    "productUrl": "https://onelink.shein.com/60/67tm5q6kovca?shc=2_RdFb4LZ5xTg",
+    "preferences": {
+      "colors": [
+        "Creme",
+        "Vinho"
+      ],
+      "materials": [
+        "Algodão",
+        "Tricô macio"
+      ]
+    }
+  },
+  {
+    "id": "sapatilha",
+    "type": "product",
+    "title": "Adidas Samba Og Maroon Cream White Bordô",
+    "description": "Tamanho 36",
+    "category": "sapatos",
+    "favorite": true,
+    "received": true,
+    "tags": [
+      "adidas",
+      "samba",
+      "maroon",
+      "cream",
+      "white",
+      "bordô"
+    ],
+    "image": "/images/adidas-samba-og-maroon-cream-white.png",
+    "imageAlt": "Tênis Adidas Samba OG em bordô e branco, visto de lado",
+    "imageFit": "contain"
+  },
+  {
+    "id": "bolsa-dourada",
+    "type": "open",
+    "title": "Bolsa Dourada",
+    "description": "Uma bolsa metalizada para dar um toque de brilho e elegância aos looks.",
+    "category": "acessorios",
     "favorite": false,
-    "tags": ["blusa", "vermelha", "balonê", "cetim", "decote coração", "Renner", "tamanho PP"],
-    "image": "/images/blusa-vermelha.png",
-    "imageAlt": "Blusa vermelha de cetim com decote coração e alças finas",
+    "received": true,
+    "tags": ["bolsa", "dourada", "metalizada", "acessórios"],
+    "image": "/images/bolsa-dourada.png",
+    "imageAlt": "Colagem de bolsas metalizadas em dourado e prata, em diferentes modelos",
+    "imageFit": "contain"
+  },
+  {
+    "id": "charm-pendente-paleta-artista-pandora",
+    "type": "product",
+    "title": "Charm Pendente Paleta de Artista",
+    "description": "Um charm Pandora colorido que celebra a criatividade e a paixão por criar.",
+    "category": "acessorios",
+    "favorite": false,
+    "tags": ["charm", "pandora", "paleta de artista", "criatividade"],
+    "image": "/images/charm-pendente-paleta-artista-pandora.png",
+    "imageAlt": "Charm Pandora prateado em formato de paleta de artista com pedras coloridas",
     "imageFit": "contain",
-    "productUrl": "https://www.lojasrenner.com.br/p/blusa-balone-em-cetim-com-decote-coracao/-/A-931635426-br.lr?sku=931635522",
-    "store": "Renner"
-  },
-  {
-    "id": "calca-jeans-confort",
-    "type": "product",
-    "title": "Calça Jeans Confort",
-    "description": "Tamanho 34",
-    "category": "roupas",
-    "favorite": false,
-    "tags": ["calça", "jeans", "reta", "comfort", "Renner", "tamanho 34"],
-    "image": "/images/calca-jeans-confort.png",
-    "imageAlt": "Calça jeans azul de corte reto usada por uma modelo",
-    "productUrl": "https://www.lojasrenner.com.br/p/calca-reta-comfort-em-jeans-premium-com-cintura-media/-/A-931834505-COR931834505-204.br.lr?sku=931834530",
-    "store": "Renner"
-  },
-  {
-    "id": "calca-preta-strass",
-    "type": "product",
-    "title": "Calça Preta Strass",
-    "description": "Tamanho 34",
-    "category": "roupas",
-    "favorite": false,
-    "tags": ["calça", "preta", "jeans", "strass", "wide leg", "Renner", "tamanho 34"],
-    "image": "/images/calca-preta-strass.png",
-    "imageAlt": "Calça jeans preta wide leg com aplicações brilhantes usada por uma modelo",
-    "productUrl": "https://www.lojasrenner.com.br/p/calca-wide-leg-em-jeans-com-cintura-media-e-aplicacao-de-brilho/-/A-931455142-br.lr?sku=931455193",
-    "store": "Renner"
+    "received": true,
+    "productUrl": "https://br.pandora.net/pt/charms/charm-pendente-paleta-de-artista/799320C01.html?product_finding_method=plp"
   }
 ]
 
