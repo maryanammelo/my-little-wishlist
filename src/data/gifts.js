@@ -64,6 +64,7 @@ const entries = [
     "description": "Siren Gaze Vestido Feminino Elegante de Verão Amarelo - SHEIN Tamanho PP/XS",
     "category": "roupas",
     "favorite": true,
+    "received": true,
     "tags": [
       "vestido",
       "amarelo manteiga",
@@ -93,6 +94,7 @@ const entries = [
     "description": "Tamanho 36",
     "category": "sapatos",
     "favorite": true,
+    "received": true,
     "tags": [
       "adidas",
       "samba",
@@ -156,6 +158,82 @@ const entries = [
     ],
     "image": "/images/calca-branca-jeans-alfaiataria.png",
     "imageAlt": "Pessoa usando calça branca de perna ampla e blusa de poás bordô"
+  },
+  {
+    "id": "calca-jeans-z1975-clara",
+    "type": "product",
+    "title": "Calça Jeans Z1975 Clara",
+    "description": "Tamanho 32",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "z1975", "clara", "zara", "roupas"],
+    "image": "/images/calca-jeans-z1975-clara.png",
+    "imageAlt": "Calça jeans azul-clara de cintura alta e modelagem reta",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-z1975-straight-cintura-alta-comprimento-longo-p08228021.html?v1=546141808"
+  },
+  {
+    "id": "calca-borgonha",
+    "type": "product",
+    "title": "Calça Borgonha",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça", "borgonha", "roupas", "tamanho 34"],
+    "image": "/images/calca-borgonha.png",
+    "imageAlt": "Calça de modelagem ampla em tom borgonha",
+    "productUrl": "https://www.zara.com/br/pt/-p08246252.html?v1=582286883"
+  },
+  {
+    "id": "calca-zw-collection-wide-leg",
+    "type": "product",
+    "title": "Calça Zw Collection Wide Leg",
+    "description": "Tamanho 32",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "wide leg", "zw collection", "zara", "tamanho 32", "roupas"],
+    "image": "/images/calca-zw-collection-wide-leg.png",
+    "imageAlt": "Calça jeans azul-escura de modelagem wide leg",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-zw-collection-perna-larga-cintura-alta-p00595811.html?v1=546142651"
+  },
+  {
+    "id": "blusa-colete-preta",
+    "type": "product",
+    "title": "Blusa Colete Preta",
+    "description": "Tamanho PP/EP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "colete", "preta", "zara", "tamanho PP", "roupas"],
+    "image": "/images/blusa-colete-preta.png",
+    "imageAlt": "Colete preto sem mangas, ajustado e com zíper frontal",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/colete-ajustado-com-volume-p02010754.html?v1=546163737"
+  },
+  {
+    "id": "blusa-top-peplum",
+    "type": "product",
+    "title": "Blusa Top Peplum",
+    "description": "Tamanho PP/EP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "top peplum", "zara", "tamanho PP", "roupas"],
+    "image": "/images/blusa-top-peplum.png",
+    "imageAlt": "Blusa preta sem mangas com cintura peplum e fechos frontais",
+    "imageFit": "cover",
+    "productUrl": "https://www.zara.com/br/pt/top-peplum-com-alamares-p05029258.html?v1=565488140"
+  },
+  {
+    "id": "blusa-assimetrica",
+    "type": "product",
+    "title": "Blusa Assimétrica",
+    "description": "Tamanho PP",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["blusa", "assimétrica", "renda", "cea", "tamanho PP", "roupas"],
+    "image": "/images/blusa-assimetrica.png",
+    "imageAlt": "Blusa preta assimétrica com gola halter e acabamento de renda na barra",
+    "productUrl": "https://www.cea.com.br/blusa-assimetrica-feminina-halterneck-com-renda-preta-1110006-preto/p"
   },
   {
     "id": "tenis",
@@ -236,25 +314,6 @@ const entries = [
     "imageAlt": "Pessoa usando camisa social branca e calça jeans, sentada em um café"
   },
   {
-    "id": "sandalia",
-    "type": "product",
-    "title": "TÊNIS HANDBALL SPEZIAL",
-    "description": "Tamanho 36",
-    "category": "sapatos",
-    "favorite": true,
-    "tags": [
-      "adidas",
-      "handball spezial",
-      "handball",
-      "spezial",
-      "bordô",
-      "tênis"
-    ],
-    "image": "/images/adidas-handball-spezial.png",
-    "imageAlt": "Tênis Adidas Handball Spezial vinho e creme, visto de lado",
-    "imageFit": "contain"
-  },
-  {
     "id": "brincos",
     "type": "product",
     "title": "Relógio Boxy Bicolor Quadrado Dourado e Prata",
@@ -303,7 +362,7 @@ const entries = [
     "id": "pijama",
     "type": "open",
     "title": "Calça Poá",
-    "description": "Tamanho 34",
+    "description": "Tamanho 32",
     "category": "roupas",
     "favorite": false,
     "tags": [
@@ -314,6 +373,19 @@ const entries = [
     "image": "/images/calca-poa.png",
     "imageAlt": "Calça branca com estampa de poás pretos",
     "imagePosition": "center 100%"
+  },
+  {
+    "id": "calca-poa-jeans",
+    "type": "product",
+    "title": "Calça Poá Jeans",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça jeans", "poá", "zara", "tamanho 34", "roupas"],
+    "image": "/images/calca-poa-jeans.png",
+    "imageAlt": "Calça jeans azul com estampa de poás claros e modelagem culotte",
+    "imageFit": "contain",
+    "productUrl": "https://www.zara.com/br/pt/jeans-z1975-culottes-cintura-alta-com-bolinhas-p06460151.html?v1=550765838"
   },
   {
     "id": "bota",
@@ -436,10 +508,24 @@ const entries = [
     "description": "Uma bolsa metalizada para dar um toque de brilho e elegância aos looks.",
     "category": "acessorios",
     "favorite": false,
+    "received": true,
     "tags": ["bolsa", "dourada", "metalizada", "acessórios"],
     "image": "/images/bolsa-dourada.png",
     "imageAlt": "Colagem de bolsas metalizadas em dourado e prata, em diferentes modelos",
     "imageFit": "contain"
+  },
+  {
+    "id": "bolsa-preta",
+    "type": "product",
+    "title": "Bolsa Preta",
+    "description": "Um clássico versátil que combina com tudo e deixa qualquer look ainda mais elegante.",
+    "category": "acessorios",
+    "favorite": false,
+    "tags": ["bolsa", "preta", "acessórios"],
+    "image": "/images/bolsa-preta.png",
+    "imageAlt": "Bolsa preta pequena de material tressê com alça de corrente dourada",
+    "imageFit": "contain",
+    "productUrl": "https://www.santalolla.com.br/bolsa-p-material-tresse-preto-3010461/p?skuId=1139525"
   },
   {
     "id": "wella-oil-reflections-duo",
@@ -516,6 +602,7 @@ const entries = [
     "image": "/images/charm-pendente-paleta-artista-pandora.png",
     "imageAlt": "Charm Pandora prateado em formato de paleta de artista com pedras coloridas",
     "imageFit": "contain",
+    "received": true,
     "productUrl": "https://br.pandora.net/pt/charms/charm-pendente-paleta-de-artista/799320C01.html?product_finding_method=plp"
   },
   {
