@@ -654,6 +654,32 @@ const entries = [
     "imageFit": "contain",
     "productUrl": "https://www.lojasrenner.com.br/p/blusa-balone-em-cetim-com-decote-coracao/-/A-931635426-br.lr?sku=931635522",
     "store": "Renner"
+  },
+  {
+    "id": "calca-jeans-confort",
+    "type": "product",
+    "title": "Calça Jeans Confort",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça", "jeans", "reta", "comfort", "Renner", "tamanho 34"],
+    "image": "/images/calca-jeans-confort.png",
+    "imageAlt": "Calça jeans azul de corte reto usada por uma modelo",
+    "productUrl": "https://www.lojasrenner.com.br/p/calca-reta-comfort-em-jeans-premium-com-cintura-media/-/A-931834505-COR931834505-204.br.lr?sku=931834530",
+    "store": "Renner"
+  },
+  {
+    "id": "calca-preta-strass",
+    "type": "product",
+    "title": "Calça Preta Strass",
+    "description": "Tamanho 34",
+    "category": "roupas",
+    "favorite": false,
+    "tags": ["calça", "preta", "jeans", "strass", "wide leg", "Renner", "tamanho 34"],
+    "image": "/images/calca-preta-strass.png",
+    "imageAlt": "Calça jeans preta wide leg com aplicações brilhantes usada por uma modelo",
+    "productUrl": "https://www.lojasrenner.com.br/p/calca-wide-leg-em-jeans-com-cintura-media-e-aplicacao-de-brilho/-/A-931455142-br.lr?sku=931455193",
+    "store": "Renner"
   }
 ]
 
