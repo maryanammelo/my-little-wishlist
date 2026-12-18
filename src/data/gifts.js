@@ -15,6 +15,20 @@ const entries = [
     "store": "Renner"
   },
   {
+    "id": "tenis-adidas-marrom",
+    "type": "product",
+    "title": "Tênis Adidas Marrom",
+    "description": "Tamanho 36",
+    "category": "sapatos",
+    "favorite": false,
+    "tags": ["tênis", "adidas", "handball spezial", "marrom", "tamanho 36"],
+    "image": "https://assets.adidas.com/images/w_500%2Cf_auto%2Cq_auto/a00e58478966443d84450a02f12ef45c_9366/TENIS_HANDBALL_SPEZIAL_Marrom_KI2179_01_00_standard.jpg",
+    "imageAlt": "Tênis Adidas Handball Spezial marrom",
+    "imageFit": "contain",
+    "productUrl": "https://www.adidas.com.br/tenis-handball-spezial/KI2179.html",
+    "store": "adidas"
+  },
+  {
     "id": "calca-jeans-confort",
     "type": "product",
     "title": "Calça Jeans Confort",
@@ -91,7 +105,7 @@ const entries = [
     "imageFit": "contain",
     "productUrl": "https://www.zara.com/br/pt/jeans-zw-collection-perna-larga-cintura-alta-p00595811.html?v1=546142651"
   },
-  {
+    {
     "id": "blusa-colete-preta",
     "type": "product",
     "title": "Blusa Colete Preta",
@@ -104,7 +118,7 @@ const entries = [
     "imageFit": "contain",
     "productUrl": "https://www.zara.com/br/pt/colete-ajustado-com-volume-p02010754.html?v1=546163737"
   },
-    {
+  {
     "id": "bolsa-borgonha",
     "type": "product",
     "title": "Relógio Boxy Romain Prata SaintGermain",
@@ -372,24 +386,6 @@ const entries = [
     "productUrl": "https://www.zara.com/br/pt/jeans-z1975-culottes-cintura-alta-com-bolinhas-p06460151.html?v1=550765838"
   },
   {
-    "id": "bota",
-    "type": "product",
-    "title": "Tênis Nike Air Max 90",
-    "description": "Tamanho 36",
-    "category": "sapatos",
-    "favorite": false,
-    "tags": [
-      "nike",
-      "air max 90",
-      "tênis",
-      "tamanho 36"
-    ],
-    "image": "/images/nike-air-max-90.png",
-    "imageAlt": "Tênis Nike Air Max 90 branco e rosa, visto de lado",
-    "imageFit": "contain",
-    "productUrl": "https://www.nike.com.br/tenis-nike-air-max-90-feminino-080182.html?cor=56"
-  },
-  {
     "id": "sueter",
     "type": "product",
     "title": "Jaqueta marrom couro",
@@ -572,6 +568,24 @@ const entries = [
     "image": "/images/colares-de-prata-referencias.png",
     "imageAlt": "Inspiração de colares delicados de prata usados em camadas",
     "imageFit": "contain"
+  },
+  {
+    "id": "bota",
+    "type": "product",
+    "title": "Tênis Nike Air Max 90",
+    "description": "Tamanho 36",
+    "category": "sapatos",
+    "favorite": false,
+    "tags": [
+      "nike",
+      "air max 90",
+      "tênis",
+      "tamanho 36"
+    ],
+    "image": "/images/nike-air-max-90.png",
+    "imageAlt": "Tênis Nike Air Max 90 branco e rosa, visto de lado",
+    "imageFit": "contain",
+    "productUrl": "https://www.nike.com.br/tenis-nike-air-max-90-feminino-080182.html?cor=56"
   },
   {
     "id": "cardigan",
