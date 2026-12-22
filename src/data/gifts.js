@@ -131,17 +131,6 @@ const entries = [
     "productUrl": "https://vt.tiktok.com/ZS9f5cdcSseRG-rx7vY/"
   },
   {
-    "id": "fone-de-ouvido",
-    "type": "product",
-    "title": "AirPods Pro 3",
-    "description": "Uma pausa no mundo, com a minha playlist favorita.",
-    "category": "eletronicos",
-    "favorite": true,
-    "tags": ["fone", "música", "headphone"],
-    "image": "/images/fone-airpods.png",
-    "imageAlt": "AirPods brancos com estojo de carregamento aberto"
-  },
-  {
     "id": "flores",
     "type": "open",
     "title": "Um buquê de flores",
@@ -663,6 +652,18 @@ const entries = [
     "imageFit": "contain",
     "received": true,
     "productUrl": "https://br.pandora.net/pt/charms/charm-pendente-paleta-de-artista/799320C01.html?product_finding_method=plp"
+  },
+  {
+    "id": "fone-de-ouvido",
+    "type": "product",
+    "title": "AirPods Pro 3",
+    "description": "Uma pausa no mundo, com a minha playlist favorita.",
+    "category": "eletronicos",
+    "favorite": true,
+    "received": true,
+    "tags": ["fone", "música", "headphone"],
+    "image": "/images/fone-airpods.png",
+    "imageAlt": "AirPods brancos com estojo de carregamento aberto"
   }
 ]
 
